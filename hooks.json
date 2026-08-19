@@ -1,0 +1,25 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Bash|Read|Write|Edit|Glob|Grep|LS",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./scripts/refresh_trajectory.sh"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./scripts/refresh_trajectory.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

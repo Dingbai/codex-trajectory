@@ -1,0 +1,35 @@
+{
+  "name": "codex-trajectory",
+  "version": "0.2.0",
+  "description": "Fold Codex session transcripts into a DSH-style trajectory view — turn-aware event ledger, timeline overview, tool-call folding, token usage, search, and inspector. Run directly via npx.",
+  "bin": {
+    "codex-trajectory": "bin/codex-trajectory.js"
+  },
+  "files": [
+    "bin/",
+    "scripts/",
+    "skills/trajectory/SKILL.md",
+    "hooks.json",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "codex",
+    "trajectory",
+    "session",
+    "transcript",
+    "visualization",
+    "ledger",
+    "tool-calls",
+    "tokens",
+    "ds"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "echo \"see README for manual verification\""
+  }
+}

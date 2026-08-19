@@ -1,0 +1,9 @@
+# npm ignore: keep the package lean (files allowlist already whitelists,
+# but __pycache__ sneaks in under scripts/; exclude it explicitly)
+**/__pycache__/
+**/*.pyc
+examples/
+install.sh
+.git/
+.gitignore
+.DS_Store
